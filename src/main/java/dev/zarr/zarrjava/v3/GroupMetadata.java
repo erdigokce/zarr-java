@@ -18,7 +18,7 @@ public final class GroupMetadata extends dev.zarr.zarrjava.core.GroupMetadata {
   @JsonProperty("node_type")
   public final String nodeType = "group";
   @JsonProperty("consolidated_metadata")
-  public final String consolidatedMetadata = null;
+  public final ConsolidatedMetadata consolidatedMetadata = null;
 
   @Nullable
   public final Attributes attributes;
